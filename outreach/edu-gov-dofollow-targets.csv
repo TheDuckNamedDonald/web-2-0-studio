@@ -1,0 +1,27 @@
+Tier,TLD,Page,DA,PA,Moz Spam Score,Moz last crawl,Outbound root domains,Nofollow outbound,Best Clay site to pitch,How to get listed
+A,.edu,https://teachinghistory.ua.edu/resources/links.html,86,43,1%,2026-10-03,246,0,mid-terms.org / dailybellringers.org,Email the UA teaching history program; you are an Alabama history teacher
+A,.edu,https://www.csun.edu/~hcedu013/plans.html,83,56,1%,2026-10-08,166,0,substituteplans.com / dailybellringers.org,Email page owner (faculty page; may be unmaintained)
+A,.edu,https://libguides.asu.edu/teachingresources/socialstudies,91,49,1%,2026-09-27,17,0,mid-terms.org,Email the guide's librarian (name on the guide)
+A,.edu,https://www.csun.edu/~sb4310/ClassroomManagementLnks.htm,83,39,1%,2026-10-08,27,0,elevatethenorm.com,Email page owner (faculty page; may be unmaintained)
+A,.gov,https://www.azed.gov/standards-practices/k-12standards/social-studies-resource,58,44,3%,2026-10-04,161,0,mid-terms.org (free resources only),Email AZ Dept of Ed social studies specialist
+A,.gov,https://dese.ade.arkansas.gov/Offices/learning-services/curriculum-support/social-studies-resources,79,47,1%,2026-10-01,45,0,mid-terms.org (free resources only),Email Arkansas DESE social studies specialist
+B,.edu,https://www.csun.edu/tnevpdc/shssslp.html,83,39,1%,2026-10-10,74,0,mid-terms.org,Email page owner (old project page)
+B,.edu,https://www.csun.edu/science/ref/lessons/index.html,83,42,1%,2026-10-15,24,0,substituteplans.com,Email page owner
+B,.edu,https://hti.osu.edu/resources/reviewed-websites/general,90,43,1%,2026-10-02,10,0,mid-terms.org,Editorially reviewed list; high bar
+B,.edu,https://libguides.tcu.edu/social_studies,73,34,1%,2026-09-25,7,0,mid-terms.org,Email the guide's librarian
+B,.edu,https://libguides.slu.edu/socialstudies,74,36,1%,2026-11-17,4,0,mid-terms.org,Email the guide's librarian
+B,.edu,https://libguides.messiah.edu/education/socialstudies,59,32,1%,2026-10-14,33,0,mid-terms.org,Email the guide's librarian
+B,.edu,https://www.utep.edu/liberalarts/center-for-history-teaching-learning/resources/for-teachers.html,73,40,1%,2026-09-30,17,0,mid-terms.org,Email the UTEP Center for History Teaching
+B,.edu,https://lesn.appstate.edu/fryeem/CI4000/ResourcesClassroomManagement.html,74,36,1%,2026-09-20,9,0,elevatethenorm.com,Course page; low odds
+B,.edu,https://libguides.snhu.edu/deiteaching,63,34,1%,2026-10-03,8,0,elevatethenorm.com,Guide has a suggestion link
+B,.edu,https://projects.library.wayne.edu/omeka-s/s/archives/page/resources-for-teachers,72,37,4%,2026-10-01,32,0,mid-terms.org,Email Wayne State archives
+B,.gov,https://www.cde.ca.gov/ci/hs/re/,93,53,9%,2026-10-02,20,0,mid-terms.org (free resources only),California Dept of Ed; strict inclusion criteria
+X,.edu,https://libguides.utdallas.edu/teacher-education/classroom-management-links,83,36,1%,not crawled,?,?,elevatethenorm.com,Unverified: Moz has no crawl of this page
+X,.edu,https://libguides.uncp.edu/SSE,65,32,1%,2025-04-09,-,-,-,Dead (404)
+X,.edu,https://www.calstatela.edu/research/cendy/links,67,34,1%,2020-09-23,-,-,-,Blocked/stale (403)
+X,.edu,https://faculty.chass.ncsu.edu/slatta/HI885/HI885links.htm,91,41,2%,2025-12-23,-,-,-,Server error (503)
+X,.edu,https://wsg.washington.edu/wow/recommend_classroom.php,92,43,1%,2021-10-15,-,-,-,Dead (404)
+X,.gov,https://educate.iowa.gov/pk-12/standards/instruction/social-studies/resources/applying-skills-content/content-area-resources,83,37,5%,2026-07-05,-,-,-,Dead (404)
+X,.gov,https://portal.ct.gov/SDE/CT-Core-Standards/Materials-for-Teachers/Science-Social-Studies-World-Languages/Social-Studies/Classroom-Resources---Social-Studies,80,45,5%,2025-11-08,-,-,-,Redirects (301); archived
+X,.gov,https://schoolsafety.gov/suggest-resource,47,26,1%,not crawled,?,?,-,Has a submission form but is school-safety only; off-topic for your sites
+X,.gov,https://education.delaware.gov/educators/academic-support/standards-and-instruction/digital-de/digital-de-resource-submission,73,38,1%,not crawled,?,?,-,Takes PDF uploads (Delaware educators); not a link placement
