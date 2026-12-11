@@ -7,6 +7,7 @@
 - **Contact names:** I couldn't open these pages from here because the network blocks them. Every email starts with `[Name]`. Each page lists its owner: LibGuides show the librarian in a profile box on the left or right, faculty pages show the professor at the top or bottom, and state agency pages list a "Contact" or "Social Studies Specialist" near the bottom.
 - **Which address to send from:** use **shu@elevatethenorm.com**. Your bell ringer pages already list it as the corrections contact, so it matches what they'll see on the site. Don't send these from an SEO agency address; a librarian will read that as link-building and delete it.
 - **Pacing:** send 3–4 a day, not all 17 at once.
+- **Econ unit:** the economics unit is added to emails 1, 2, 3, 5, 6, 7, 10, 11 and 12 as a second, optional suggestion. It links to the free unit plans page; the econ unit sits under "Social Studies Units" there. Cut that paragraph if you want an email to stay focused on one link.
 - **Follow up once** after 7–10 days with the short follow-up at the bottom. Don't send a third email.
 
 ---
@@ -30,6 +31,12 @@ If you'd like to add it, here's everything in one spot:
 > Twelve 3–5 minute warm-ups for grades 6–12 built from National Archives primary documents, with answers and teacher notes.
 
 There's a world history set built the same way if that's more useful: https://dailybellringers.org/world-history-bell-ringers/
+
+If you list economics resources, I also have a free high school econ unit:
+
+> **Economics Essentials: Choices, Markets, and Money (Grades 9–12)**
+> https://elevatethenorm.com/free-unit-plans/
+> A free 10-lesson high school economics unit covering scarcity, opportunity cost, supply and demand, price controls and personal finance, ending with a team Food Truck Challenge. 63 printable pages with a unit test and answer keys, plus an editable Word file. No email required.
 
 Thanks for keeping that page up. It's a real help to teachers.
 
@@ -55,6 +62,8 @@ I'm a 6–12 social studies teacher, and I put together eight complete units tha
 > https://elevatethenorm.com/free-unit-plans/
 > Eight free, editable units (10 lessons each) for ELA, math, science and social studies, with tests and answer keys.
 
+The high school social studies unit is a full economics unit (scarcity, supply and demand, price controls and personal finance, ending with a team Food Truck Challenge), so it may also fit if you list economics resources.
+
 If it doesn't fit what you're collecting, no worries. Thanks for the list.
 
 Clay Shumate
@@ -79,6 +88,12 @@ It's a set of U.S. history bell ringers with answers. Every fact is pulled from 
 > Twelve source-based U.S. history warm-ups for grades 6–12 with answers, plus a guide to writing your own from National Archives documents.
 
 There's a companion world history set too: https://dailybellringers.org/world-history-bell-ringers/
+
+If you list economics resources, I also have a free high school econ unit:
+
+> **Economics Essentials: Choices, Markets, and Money (Grades 9–12)**
+> https://elevatethenorm.com/free-unit-plans/
+> A free 10-lesson high school economics unit covering scarcity, opportunity cost, supply and demand, price controls and personal finance, ending with a team Food Truck Challenge. 63 printable pages with a unit test and answer keys, plus an editable Word file. No email required.
 
 Thank you for considering it.
 
@@ -131,6 +146,12 @@ It's a set of U.S. history bell ringers built entirely from the National Archive
 
 A matching world history set is here: https://dailybellringers.org/world-history-bell-ringers/
 
+If you list economics resources, I also have a free high school econ unit:
+
+> **Economics Essentials: Choices, Markets, and Money (Grades 9–12)**
+> https://elevatethenorm.com/free-unit-plans/
+> A free 10-lesson high school economics unit covering scarcity, opportunity cost, supply and demand, price controls and personal finance, ending with a team Food Truck Challenge. 63 printable pages with a unit test and answer keys, plus an editable Word file. No email required.
+
 Thank you for considering it.
 
 Clay Shumate
@@ -153,6 +174,12 @@ It's 12 U.S. history bell ringers taken from the National Archives' Milestone Do
 > **U.S. History Bell Ringers (Free, With Answers)**
 > https://dailybellringers.org/us-history-bell-ringers/
 > Twelve free U.S. history warm-ups for grades 6–12 built from the National Archives' Milestone Documents, with answers.
+
+If you list economics resources, I also have a free high school econ unit:
+
+> **Economics Essentials: Choices, Markets, and Money (Grades 9–12)**
+> https://elevatethenorm.com/free-unit-plans/
+> A free 10-lesson high school economics unit covering scarcity, opportunity cost, supply and demand, price controls and personal finance, ending with a team Food Truck Challenge. 63 printable pages with a unit test and answer keys, plus an editable Word file. No email required.
 
 Thank you for your time.
 
@@ -178,6 +205,12 @@ SubstitutePlans.com has 62 free social studies lessons for middle and high schoo
 > **Social Studies Lesson Plans, Grades 6–12 (Free)**
 > https://substituteplans.com/social-studies-sub-plans/
 > 62 free printable social studies lessons for grades 6–12, each with teacher directions and an answer key.
+
+If you list economics resources, I also have a free high school econ unit:
+
+> **Economics Essentials: Choices, Markets, and Money (Grades 9–12)**
+> https://elevatethenorm.com/free-unit-plans/
+> A free 10-lesson high school economics unit covering scarcity, opportunity cost, supply and demand, price controls and personal finance, ending with a team Food Truck Challenge. 63 printable pages with a unit test and answer keys, plus an editable Word file. No email required.
 
 Thanks for considering it.
 
@@ -248,6 +281,12 @@ I'm a 6–12 social studies teacher, and I'd like to suggest a free resource for
 
 It shows step by step how to turn a primary source into a 3–5 minute warm-up, which is a skill new teachers need on day one. It's free, with no sign-up.
 
+If you list economics resources, I also have a free high school econ unit:
+
+> **Economics Essentials: Choices, Markets, and Money (Grades 9–12)**
+> https://elevatethenorm.com/free-unit-plans/
+> A free 10-lesson high school economics unit covering scarcity, opportunity cost, supply and demand, price controls and personal finance, ending with a team Food Truck Challenge. 63 printable pages with a unit test and answer keys, plus an editable Word file. No email required.
+
 Thanks for considering it.
 
 Clay Shumate
@@ -270,6 +309,12 @@ SubstitutePlans.com has 62 free printable social studies lessons for grades 6–
 > **Social Studies Lesson Plans, Grades 6–12 (Free)**
 > https://substituteplans.com/social-studies-sub-plans/
 > 62 free printable social studies lessons for grades 6–12 with teacher directions and answer keys.
+
+If you list economics resources, I also have a free high school econ unit:
+
+> **Economics Essentials: Choices, Markets, and Money (Grades 9–12)**
+> https://elevatethenorm.com/free-unit-plans/
+> A free 10-lesson high school economics unit covering scarcity, opportunity cost, supply and demand, price controls and personal finance, ending with a team Food Truck Challenge. 63 printable pages with a unit test and answer keys, plus an editable Word file. No email required.
 
 Thank you for your time.
 
@@ -295,6 +340,12 @@ I'm a 6–12 social studies teacher, and I'd like to suggest a free resource for
 > Full-year bell ringer sets for grades 6–12: 187 daily warm-ups, an answer line for every day, and a standards index. No email needed.
 
 Each set is a single PDF that prints in black and white, and every prompt works without the teacher in the room, so it's handy for student teachers and subs.
+
+If you list economics resources, I also have a free high school econ unit:
+
+> **Economics Essentials: Choices, Markets, and Money (Grades 9–12)**
+> https://elevatethenorm.com/free-unit-plans/
+> A free 10-lesson high school economics unit covering scarcity, opportunity cost, supply and demand, price controls and personal finance, ending with a team Food Truck Challenge. 63 printable pages with a unit test and answer keys, plus an editable Word file. No email required.
 
 Thanks for considering it.
 
