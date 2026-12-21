@@ -1,0 +1,17 @@
+title: Buzz & Beyond
+description: >-
+  Entertainment, culture, and the stuff everyone's talking about —
+  movies, music, streaming, and the trends behind them.
+theme: minima
+markdown: kramdown
+author: Buzz & Beyond Staff
+
+minima:
+  skin: dark
+
+show_excerpts: true
+
+header_pages:
+  - about.md
+  - contact.md
+  - privacy-policy.md

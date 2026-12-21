@@ -1,0 +1,29 @@
+# Rotating fictional byline roster for Buzz & Beyond.
+# Photos not yet attached — source generic headshots from Envato before launch
+# (per standing rule: each PBN/cloud property gets its own distinct author set,
+# no faces or bios shared across properties).
+
+- id: megan-ross
+  name: Megan Ross
+  bio: Covers streaming and television for Buzz & Beyond, with a soft spot for anything that gets cancelled after one perfect season.
+  photo: /assets/authors/megan-ross.jpg
+
+- id: derek-holt
+  name: Derek Holt
+  bio: Writes about music and award season. Has strong opinions about sophomore albums.
+  photo: /assets/authors/derek-holt.jpg
+
+- id: priya-nandan
+  name: Priya Nandan
+  bio: Tracks box office and franchise news. Keeps a running tally of reboot announcements.
+  photo: /assets/authors/priya-nandan.jpg
+
+- id: jonah-weiss
+  name: Jonah Weiss
+  bio: Pop culture generalist — internet trends, viral moments, and whatever everyone's talking about this week.
+  photo: /assets/authors/jonah-weiss.jpg
+
+- id: alicia-brandt
+  name: Alicia Brandt
+  bio: Writes about the business side of entertainment — streaming numbers, studio deals, and what they mean for what gets made next.
+  photo: /assets/authors/alicia-brandt.jpg
